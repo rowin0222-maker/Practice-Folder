@@ -1,0 +1,52 @@
+<!-- templates/error_transaction_not_found.html -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Transaction Missing</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', sans-serif;
+                text-align: center;
+                margin-top: 80px;
+                color: #555;
+            }
+
+            .emoji {
+                font-size: 60px;
+                margin-bottom: 20px;
+            }
+
+            .error-box {
+                border: 2px dashed #aaa;
+                padding: 40px;
+                border-radius: 12px;
+                display: inline-block;
+            }
+
+            a.button {
+                margin-top: 20px;
+                display: inline-block;
+                background-color: #007BFF;
+                color: white;
+                padding: 10px 18px;
+                text-decoration: none;
+                border-radius: 6px;
+            }
+
+            a.button:hover {
+                background-color: #0056b3;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="error-box">
+            <div class="emoji">🤔</div>
+            <h1>Transaction Not Found</h1>
+            <p>We tried digging through the archives but came up empty.</p>
+            <p><em>{{ error_message }}</em></p>
+            <a href="button" href="{{ url_for('main.transactions') }}">Back to Transactions</a>
+        </div>
+    </body>
+</html>
+
+
